@@ -49,12 +49,15 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-4">
+    <div className="min-h-screen flex flex-col items-center justify-center gap-4 p-4">
+      <h1 className="text-2xl font-semibold text-center">
+        Mentor-Student Platform
+      </h1>
       <form
         onSubmit={handleLogin}
         className="w-full max-w-sm space-y-4 border p-6 rounded-lg shadow-sm"
       >
-        <h1 className="text-2xl font-semibold text-center">Sign In</h1>
+        <h2 className="text-xl font-semibold text-center">Sign In</h2>
 
         {error && (
           <p className="text-red-600 text-sm bg-red-50 p-2 rounded">{error}</p>
